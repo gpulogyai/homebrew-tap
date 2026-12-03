@@ -20,15 +20,15 @@
 # tap's cask_renames.json maps letthembuild -> ltb, which Homebrew resolves as
 # a rename and tells the user about.
 cask "ltb" do
-  version "1.1.386"
+  version "1.1.389"
 
   on_arm do
-    sha256 "ac508d599bf69aefe1c8ff1881e6a932381239f502cbcde48157bcbea0fd64eb"
+    sha256 "74cacf5ac15af25e03a89a8116bc568c457d75051ee553c92fe75b33ddcf3a43"
 
     url "https://letthembuild.com/updates/LetThemBuild-#{version}-arm64-mac.zip"
   end
   on_intel do
-    sha256 "dd2e28ff392eb2ea025d16dd6b8f4ce4f0328e29c14b97f0cac5f62a88aea67d"
+    sha256 "7479147b123efde04439a006eff1915d9238757297fd9d95d0514167c9f47d9f"
 
     url "https://letthembuild.com/updates/LetThemBuild-#{version}-x64-mac.zip"
   end
